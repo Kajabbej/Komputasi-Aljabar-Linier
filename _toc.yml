@@ -6,6 +6,6 @@ root: intro
 chapters:
 - file: biodata/biodata
 - file: materi/materi
-  sections:
-  - file: materi/transformasi_pencerminan
 - file: tugas/tugas
+  sections:
+  - file: tugas/transformasi_pencerminan

@@ -6,7 +6,6 @@ Halaman ini didedikasikan untuk mendokumentasikan materi pembelajaran Aljabar Li
 
 ### 1. Transformasi Geometri (Pencerminan)
 *Penjelasan mengenai transformasi geometri, khususnya operasi pencerminan terhadap sumbu koordinat.*
-* [Buka Catatan / Notebook](transformasi_pencerminan) *(Contoh tautan)*
 
 ### 2. Dekomposisi Matriks
 *Materi tentang pemecahan matriks menjadi bagian-bagian penyusunnya.*
