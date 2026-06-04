@@ -4,11 +4,13 @@ Halaman ini didedikasikan untuk mendokumentasikan materi pembelajaran Aljabar Li
 
 ## Daftar Materi
 
-### 1. Transformasi Geometri (Pencerminan)
-*Penjelasan mengenai transformasi geometri, khususnya operasi pencerminan terhadap sumbu koordinat.*
+### 1. Matriks, SPL, dan Eliminasi Gaussian
+*Pembahasan mendalam tentang operasi matriks, representasi Sistem Persamaan Linear (SPL), dan metode penyelesaian Eliminasi Gaussian.*
+* [Buka Notebook Materi](matriks_dan_spl)
 
-### 2. Dekomposisi Matriks
-*Materi tentang pemecahan matriks menjadi bagian-bagian penyusunnya.*
+### 2. Dekomposisi QR
+*Penjelasan teori Dekomposisi QR, ortogonalisasi Gram-Schmidt, dan implementasi komputasi.*
+* [Buka Notebook Materi](dekomposisi_qr)
 
 ---
 

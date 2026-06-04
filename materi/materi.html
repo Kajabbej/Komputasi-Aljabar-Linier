@@ -60,10 +60,12 @@
     <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'materi/materi';</script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="Tugas &amp; Latihan" href="../tugas/tugas.html" />
+    <link rel="next" title="Matriks, Sistem Persamaan Linear (SPL), dan Eliminasi Gaussian" href="matriks_dan_spl.html" />
     <link rel="prev" title="Biodata Saya" href="../biodata/biodata.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
@@ -170,7 +172,11 @@
         </ul>
         <ul class="current nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../biodata/biodata.html">Biodata Saya</a></li>
-<li class="toctree-l1 current active"><a class="current reference internal" href="#">Materi Pembelajaran</a></li>
+<li class="toctree-l1 current active has-children"><a class="current reference internal" href="#">Materi Pembelajaran</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="matriks_dan_spl.html">Matriks, Sistem Persamaan Linear (SPL), dan Eliminasi Gaussian</a></li>
+<li class="toctree-l2"><a class="reference internal" href="dekomposisi_qr.html">Dekomposisi QR</a></li>
+</ul>
+</details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../tugas/tugas.html">Tugas &amp; Latihan</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../tugas/transformasi_pencerminan.html">Transformasi Pencerminan Titik</a></li>
 </ul>
@@ -368,8 +374,8 @@
             <nav aria-label="Page">
                 <ul class="visible nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#daftar-materi">Daftar Materi</a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#transformasi-geometri-pencerminan">1. Transformasi Geometri (Pencerminan)</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#dekomposisi-matriks">2. Dekomposisi Matriks</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#matriks-spl-dan-eliminasi-gaussian">1. Matriks, SPL, dan Eliminasi Gaussian</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#dekomposisi-qr">2. Dekomposisi QR</a></li>
 </ul>
 </li>
 </ul>
@@ -388,17 +394,25 @@
 <p>Halaman ini didedikasikan untuk mendokumentasikan materi pembelajaran Aljabar Linear dan Geometri.</p>
 <section id="daftar-materi">
 <h2>Daftar Materi<a class="headerlink" href="#daftar-materi" title="Link to this heading">#</a></h2>
-<section id="transformasi-geometri-pencerminan">
-<h3>1. Transformasi Geometri (Pencerminan)<a class="headerlink" href="#transformasi-geometri-pencerminan" title="Link to this heading">#</a></h3>
-<p><em>Penjelasan mengenai transformasi geometri, khususnya operasi pencerminan terhadap sumbu koordinat.</em></p>
+<section id="matriks-spl-dan-eliminasi-gaussian">
+<h3>1. Matriks, SPL, dan Eliminasi Gaussian<a class="headerlink" href="#matriks-spl-dan-eliminasi-gaussian" title="Link to this heading">#</a></h3>
+<p><em>Pembahasan mendalam tentang operasi matriks, representasi Sistem Persamaan Linear (SPL), dan metode penyelesaian Eliminasi Gaussian.</em></p>
+<ul class="simple">
+<li><p><a class="reference internal" href="matriks_dan_spl.html"><span class="doc std std-doc">Buka Notebook Materi</span></a></p></li>
+</ul>
 </section>
-<section id="dekomposisi-matriks">
-<h3>2. Dekomposisi Matriks<a class="headerlink" href="#dekomposisi-matriks" title="Link to this heading">#</a></h3>
-<p><em>Materi tentang pemecahan matriks menjadi bagian-bagian penyusunnya.</em></p>
+<section id="dekomposisi-qr">
+<h3>2. Dekomposisi QR<a class="headerlink" href="#dekomposisi-qr" title="Link to this heading">#</a></h3>
+<p><em>Penjelasan teori Dekomposisi QR, ortogonalisasi Gram-Schmidt, dan implementasi komputasi.</em></p>
+<ul class="simple">
+<li><p><a class="reference internal" href="dekomposisi_qr.html"><span class="doc std std-doc">Buka Notebook Materi</span></a></p></li>
+</ul>
 <hr class="docutils" />
 <p><em>Catatan: Anda dapat menambahkan sub-halaman baru atau langsung menulis materi lengkap Anda di halaman ini menggunakan teks Markdown maupun kode Python interaktif (Jupyter Notebook).</em></p>
 </section>
 </section>
+<div class="toctree-wrapper compound">
+</div>
 </section>
 
     <script type="text/x-thebe-config">
@@ -441,11 +455,11 @@
       </div>
     </a>
     <a class="right-next"
-       href="../tugas/tugas.html"
+       href="matriks_dan_spl.html"
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">Tugas &amp; Latihan</p>
+        <p class="prev-next-title">Matriks, Sistem Persamaan Linear (SPL), dan Eliminasi Gaussian</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>
@@ -468,8 +482,8 @@
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="visible nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#daftar-materi">Daftar Materi</a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#transformasi-geometri-pencerminan">1. Transformasi Geometri (Pencerminan)</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#dekomposisi-matriks">2. Dekomposisi Matriks</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#matriks-spl-dan-eliminasi-gaussian">1. Matriks, SPL, dan Eliminasi Gaussian</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#dekomposisi-qr">2. Dekomposisi QR</a></li>
 </ul>
 </li>
 </ul>
